@@ -1,0 +1,57 @@
+/* Base reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Courier New', monospace;
+}
+
+/* Background */
+body {
+  height: 100vh;
+  background: linear-gradient(180deg, #0b0033 0%, #1a003d 40%, #000010 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff71ce;
+}
+
+/* Container */
+.container {
+  text-align: center;
+}
+
+/* Button styling */
+button {
+  background: linear-gradient(90deg, #ff00cc, #00ffff);
+  border: none;
+  padding: 15px 40px;
+  font-size: 18px;
+  color: #0b0033;
+  cursor: pointer;
+  text-shadow: 0 0 5px rgba(255,255,255,0.6);
+  box-shadow:
+    0 0 10px #ff00cc,
+    0 0 20px #00ffff;
+  margin-bottom: 20px;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow:
+    0 0 15px #ff00cc,
+    0 0 30px #00ffff;
+}
+
+/* Output text box */
+#output {
+  padding: 20px 40px;
+  border: 2px solid #ff71ce;
+  color: #ff71ce;
+  background: rgba(0, 0, 0, 0.4);
+  box-shadow:
+    0 0 10px #ff71ce,
+    inset 0 0 10px #ff71ce;
+  letter-spacing: 2px;
+}
